@@ -1,0 +1,19 @@
+# La web tiene su propio repositorio Git.
+/localpixel/
+
+# Material de clase y archivos generados.
+/Requisitos-Proyecto-JoseAcosta.pdf
+/tmp/
+*.drawio.bkp
+
+# Configuración local y claves.
+/.idea/
+/.aws/
+/.codex/
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12

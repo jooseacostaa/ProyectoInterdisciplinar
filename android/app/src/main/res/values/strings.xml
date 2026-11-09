@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">LocalPixel</string>
+    <string name="acceso">Iniciar sesión</string>
+    <string name="registro">Crear cuenta</string>
+    <string name="ya_tengo_cuenta">Ya tengo cuenta</string>
+    <string name="nombre_cliente">Nombre</string>
+    <string name="confirmacion">Repite la contraseña</string>
+    <string name="registro_correcto">Cuenta creada. Ya puedes iniciar sesión.</string>
+    <string name="registro_invalido">Completa el nombre y un correo válido. Las contraseñas deben coincidir y tener al menos ocho caracteres.</string>
+    <string name="editar">Editar pedido</string>
+    <string name="eliminar">Eliminar pedido</string>
+    <string name="editar_nombre">Editar pedido %1$s</string>
+    <string name="eliminar_nombre">Eliminar pedido %1$s</string>
+    <string name="confirmar_borrado">¿Eliminar el pedido «%1$s»? Esta acción es permanente.</string>
+    <string name="correo">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="pedidos">Mis pedidos</string>
+    <string name="nuevo">Nuevo pedido</string>
+    <string name="actualizar">Actualizar listado</string>
+    <string name="salir">Cerrar sesión</string>
+    <string name="cargando">Cargando…</string>
+    <string name="vacio">Todavía no tienes pedidos.</string>
+    <string name="nombre">Nombre del pedido</string>
+    <string name="dominio">Dominio deseado</string>
+    <string name="descripcion">Descripción</string>
+    <string name="servicios">Servicios. Selecciona al menos uno.</string>
+    <string name="guardar">Guardar pedido</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="datos_obligatorios">Completa los campos y selecciona al menos un servicio.</string>
+    <string name="credenciales_obligatorias">Introduce tu correo y contraseña.</string>
+    <string name="permiso_red">Permite el acceso a la red local para conectar con LocalPixel. Si has bloqueado el permiso, puedes activarlo en los ajustes de la aplicación.</string>
+    <string name="dominio_pedido">Dominio deseado: %1$s</string>
+    <string name="servicios_pedido">Servicios: %1$s</string>
+    <string name="sin_servicios">No hay servicios disponibles.</string>
+</resources>
+

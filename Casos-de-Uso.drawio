@@ -1,0 +1,88 @@
+<mxfile host="Electron">
+  <diagram id="localpixel-casos-uso" name="Casos de uso">
+    <mxGraphModel dx="2467" dy="1255" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1320" pageHeight="1220" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sistema" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=2;verticalAlign=top;align=center;spacingTop=15;fontSize=24;fontStyle=1;fontColor=#17233D;container=0;" value="LocalPixel" vertex="1">
+          <mxGeometry height="1070" width="860" x="180" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="visitante" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#55BFA9;strokeColor=#299C87;strokeWidth=2;fontColor=#17233D;fontSize=17;" value="Visitante" vertex="1">
+          <mxGeometry height="90" width="50" x="60" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="cliente" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#55BFA9;strokeColor=#299C87;strokeWidth=2;fontColor=#17233D;fontSize=17;" value="Cliente" vertex="1">
+          <mxGeometry height="90" width="50" x="1160" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="cu01" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFCC4D;strokeColor=#DAA520;strokeWidth=1.5;fontColor=#17233D;fontSize=16;align=center;verticalAlign=middle;" value="CU-01&lt;br&gt;&lt;b&gt;Registrarse&lt;/b&gt;" vertex="1">
+          <mxGeometry height="85" width="230" x="530" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="cu02" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFCC4D;strokeColor=#DAA520;strokeWidth=1.5;fontColor=#17233D;fontSize=16;align=center;verticalAlign=middle;" value="CU-02&lt;br&gt;&lt;b&gt;Iniciar sesión&lt;/b&gt;" vertex="1">
+          <mxGeometry height="85" width="230" x="530" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="cu10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFCC4D;strokeColor=#DAA520;strokeWidth=1.5;fontColor=#17233D;fontSize=16;align=center;verticalAlign=middle;" value="CU-10&lt;br&gt;&lt;b&gt;Consultar ayuda&lt;/b&gt;" vertex="1">
+          <mxGeometry height="85" width="230" x="530" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="cu03" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFCC4D;strokeColor=#DAA520;strokeWidth=1.5;fontColor=#17233D;fontSize=16;align=center;verticalAlign=middle;" value="CU-03&lt;br&gt;&lt;b&gt;Cerrar sesión&lt;/b&gt;" vertex="1">
+          <mxGeometry height="85" width="230" x="530" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="cu05" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFCC4D;strokeColor=#DAA520;strokeWidth=1.5;fontColor=#17233D;fontSize=16;align=center;verticalAlign=middle;" value="CU-05&lt;br&gt;&lt;b&gt;Crear pedido&lt;/b&gt;" vertex="1">
+          <mxGeometry height="85" width="230" x="530" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="cu06" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFCC4D;strokeColor=#DAA520;strokeWidth=1.5;fontColor=#17233D;fontSize=16;align=center;verticalAlign=middle;" value="CU-06&lt;br&gt;&lt;b&gt;Consultar pedidos&lt;/b&gt;" vertex="1">
+          <mxGeometry height="85" width="230" x="530" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="cu07" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFCC4D;strokeColor=#DAA520;strokeWidth=1.5;fontColor=#17233D;fontSize=16;align=center;verticalAlign=middle;" value="CU-07&lt;br&gt;&lt;b&gt;Buscar pedidos&lt;/b&gt;" vertex="1">
+          <mxGeometry height="85" width="230" x="530" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="cu08" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFCC4D;strokeColor=#DAA520;strokeWidth=1.5;fontColor=#17233D;fontSize=16;align=center;verticalAlign=middle;" value="CU-08&lt;br&gt;&lt;b&gt;Modificar pedido&lt;/b&gt;" vertex="1">
+          <mxGeometry height="85" width="230" x="530" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="cu09" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFCC4D;strokeColor=#DAA520;strokeWidth=1.5;fontColor=#17233D;fontSize=16;align=center;verticalAlign=middle;" value="CU-09&lt;br&gt;&lt;b&gt;Eliminar pedido&lt;/b&gt;" vertex="1">
+          <mxGeometry height="85" width="230" x="530" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="cu04" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFCC4D;strokeColor=#DAA520;strokeWidth=1.5;fontColor=#17233D;fontSize=16;align=center;verticalAlign=middle;" value="CU-04&lt;br&gt;&lt;b&gt;Consultar servicios&lt;br&gt;disponibles&lt;/b&gt;" vertex="1">
+          <mxGeometry height="85" width="230" x="210" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="visitante-cu01" edge="1" parent="1" source="visitante" style="html=1;endArrow=none;startArrow=none;rounded=0;strokeColor=#64748B;strokeWidth=1.5;" target="cu01" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="visitante-cu02" edge="1" parent="1" source="visitante" style="html=1;endArrow=none;startArrow=none;rounded=0;strokeColor=#64748B;strokeWidth=1.5;" target="cu02" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="visitante-cu10" edge="1" parent="1" source="visitante" style="html=1;endArrow=none;startArrow=none;rounded=0;strokeColor=#64748B;strokeWidth=1.5;" target="cu10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cliente-cu03" edge="1" parent="1" source="cliente" style="html=1;endArrow=none;startArrow=none;rounded=0;strokeColor=#64748B;strokeWidth=1.5;" target="cu03" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cliente-cu05" edge="1" parent="1" source="cliente" style="html=1;endArrow=none;startArrow=none;rounded=0;strokeColor=#64748B;strokeWidth=1.5;" target="cu05" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cliente-cu06" edge="1" parent="1" source="cliente" style="html=1;endArrow=none;startArrow=none;rounded=0;strokeColor=#64748B;strokeWidth=1.5;" target="cu06" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cliente-cu07" edge="1" parent="1" source="cliente" style="html=1;endArrow=none;startArrow=none;rounded=0;strokeColor=#64748B;strokeWidth=1.5;" target="cu07" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cliente-cu08" edge="1" parent="1" source="cliente" style="html=1;endArrow=none;startArrow=none;rounded=0;strokeColor=#64748B;strokeWidth=1.5;" target="cu08" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cliente-cu09" edge="1" parent="1" source="cliente" style="html=1;endArrow=none;startArrow=none;rounded=0;strokeColor=#64748B;strokeWidth=1.5;" target="cu09" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cliente-cu10" edge="1" parent="1" source="cliente" style="html=1;endArrow=none;startArrow=none;rounded=0;strokeColor=#64748B;strokeWidth=1.5;" target="cu10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="crear-incluye-servicios" edge="1" parent="1" source="cu05" style="html=1;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;strokeColor=#64748B;fontSize=14;fontColor=#475569;labelBackgroundColor=#F8FAFC;strokeWidth=1.5;" target="cu04" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="modificar-incluye-servicios" edge="1" parent="1" source="cu08" style="html=1;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;strokeColor=#64748B;fontSize=14;fontColor=#475569;labelBackgroundColor=#F8FAFC;strokeWidth=1.5;" target="cu04" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-cliente" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;fontSize=14;fontColor=#475569;" value="Sesión iniciada.&lt;br&gt;Gestiona únicamente&lt;br&gt;sus propios pedidos." vertex="1">
+          <mxGeometry height="75" width="210" x="1080" y="735" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
