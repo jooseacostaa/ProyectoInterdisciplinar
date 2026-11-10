@@ -2,7 +2,9 @@
 
 Empresa dedicada a la creación y venta de páginas web para pequeñas y medianas empresas.
 
-El frontend de DAD se encuentra en `localpixel/`. Su documentación de ejecución está en `localpixel/README.md`.
+El frontend se descarga por separado desde el [repositorio de LocalPixel](https://github.com/jooseacostaa/localPixel) y se coloca en `localpixel/`.
+
+[Manual de instalación](#10-manual-de-instalación) · [Manual de usuario](#11-manual-de-usuario)
 
 ## Estado de esta fase
 
@@ -376,6 +378,99 @@ Después del registro, `POST /api/sesion` recibe `correo` y `password`. Responde
 
 Se probó por HTTP contra MySQL el ciclo completo de un pedido, la búsqueda, la validación de servicios y el aislamiento entre dos clientes. Los registros temporales se retiraron al terminar.
 
-## Pendiente de las siguientes fases
+## 10. Manual de instalación
 
-SOJ e IPW según las actividades del campus y manuales de instalación y usuario con capturas.
+### Requisitos
+
+| Parte | Software |
+|---|---|
+| Proyecto | Git y acceso a los dos repositorios de GitHub. |
+| Base de datos | Laragon con MySQL. Se ha probado con MySQL 8.4.3. |
+| Backend | IntelliJ IDEA, Maven y un JDK. Se ha probado con JDK 27 y el proyecto compila para Java 17. |
+| Web | Node.js 20.9 o posterior y npm. |
+| Android | Android Studio, SDK de Android API 37 y un emulador. El Gradle Wrapper del proyecto usa un JDK 25 para su proceso de compilación. |
+
+### 1. Descargar el proyecto
+
+Abre PowerShell en la carpeta donde quieras guardar el proyecto y ejecuta:
+
+```powershell
+git clone https://github.com/jooseacostaa/ProyectoInterdisciplinar.git ProyectoInterdi
+cd ProyectoInterdi
+git clone https://github.com/jooseacostaa/localPixel.git localpixel
+```
+
+La carpeta `ProyectoInterdi` quedará con `database`, `backend`, `localpixel` y `android`. Si GitHub solicita acceso, inicia sesión con la cuenta que tiene permiso para consultar los repositorios.
+
+### 2. Preparar MySQL
+
+1. Inicia MySQL desde Laragon.
+2. Abre una conexión local en HeidiSQL con tu usuario de MySQL. El puerto predeterminado es `3306`.
+3. Abre [database/schema.sql](database/schema.sql) y ejecútalo completo una vez sobre una instalación nueva. El script crea la base `localpixel`, sus cuatro tablas y el catálogo inicial de servicios.
+4. Actualiza la lista de bases de datos. Comprueba que aparecen `cliente`, `pedido`, `pedido_servicio` y `servicio`.
+
+![Consulta de MySQL con las cuatro tablas y el catálogo inicial tras ejecutar el esquema](docs/capturas/instalacion-base-datos.png)
+
+### 3. Arrancar el backend
+
+1. En IntelliJ IDEA, abre [backend/pom.xml](backend/pom.xml) como proyecto Maven y espera a que se carguen las dependencias.
+2. Abre la configuración de ejecución de `LocalPixelApplication`. En **Environment variables**, establece `LOCALPIXEL_DB_USER` con tu usuario de MySQL. Si el usuario tiene contraseña, añade `LOCALPIXEL_DB_PASSWORD` con su valor.
+3. Ejecuta `LocalPixelApplication`. La consola indicará que el servidor escucha en el puerto `8080`. Mantén el backend en marcha mientras utilices la web o Android.
+
+La configuración predeterminada conecta con `jdbc:mysql://127.0.0.1:3306/localpixel`. Si tu MySQL usa otro puerto o nombre de base, indica su URL con `LOCALPIXEL_DB_URL` en la configuración de ejecución.
+
+### 4. Arrancar la web
+
+En una terminal de PowerShell situada en `localpixel`, ejecuta:
+
+```powershell
+npm.cmd ci
+npm.cmd run dev
+```
+
+Abre `http://localhost:3000/` en Chrome y comprueba que aparece el **Panel de control**. Next.js reenvía las peticiones de la web al backend local.
+
+![Salidas de arranque de Spring Boot en el puerto 8080 y Next.js en el puerto 3000](docs/capturas/instalacion-arranque.png)
+
+### 5. Ejecutar Android
+
+1. Abre la carpeta `android` en Android Studio y espera a que termine la sincronización de Gradle. Instala la plataforma Android API 37 desde **SDK Manager** si se solicita.
+2. En **Device Manager**, inicia un dispositivo virtual. Selecciona el módulo `app` y pulsa **Run** para instalar y abrir la versión de depuración.
+3. Comprueba que aparece la pantalla de acceso. Si Android solicita permiso de red local al iniciar sesión o registrarte, concédelo para que el emulador pueda conectarse al backend del equipo.
+
+La app usa `http://10.0.2.2:8080/api` para acceder al backend desde el emulador. Si la conexión falla, comprueba que MySQL y `LocalPixelApplication` estén en ejecución.
+
+<img src="docs/capturas/android-acceso.png" width="300" alt="LocalPixel abierto en el emulador Android con campos de correo y contraseña y botones de acceso y registro" />
+
+## 11. Manual de usuario
+
+### 1. Crear una cuenta y acceder
+
+- En la **web**, abre **Iniciar sesión → Crear cuenta**. Escribe tu nombre, correo y una contraseña de al menos ocho caracteres. Repite la contraseña, pulsa **Crear cuenta** e inicia sesión cuando aparezca la confirmación.
+- En **Android**, pulsa **Crear cuenta** en la pantalla de acceso y rellena los mismos datos. Tras el alta, inicia sesión con el correo y la contraseña.
+
+La misma cuenta permite acceder a los pedidos desde ambas aplicaciones. Las capturas de este manual usan datos de ejemplo.
+
+![Pantalla web de registro de LocalPixel con los campos obligatorios](docs/capturas/web-registro.png)
+
+### 2. Crear un pedido
+
+- En la **web**, abre **Comprar página**. Rellena el nombre del pedido, el dominio deseado y la descripción. Selecciona al menos un servicio. Pulsa **Continuar**, comprueba la selección y pulsa **Confirmar** para guardar. La página muestra «Pedido guardado correctamente».
+- En **Android**, abre **Mis pedidos → Nuevo pedido**. Rellena los campos, selecciona uno o varios servicios y pulsa **Guardar pedido**. Al guardarse, vuelves al listado.
+
+![Confirmación de un pedido web con los servicios Tienda online y Portfolio](docs/capturas/web-confirmar-pedido.png)
+
+### 3. Consultar, buscar, editar y eliminar pedidos
+
+| Acción | Web | Android |
+|---|---|---|
+| Consultar | Abre **Mis pedidos** para ver el dominio, la descripción y los servicios de cada pedido. | Abre **Mis pedidos**. Pulsa **Actualizar listado** si has hecho cambios desde la web. |
+| Buscar | Escribe parte del nombre y pulsa **Buscar**. Pulsa **Limpiar búsqueda** para recuperar el listado completo. | Consulta los pedidos en el listado. |
+| Editar | Pulsa **Editar** en el pedido, modifica sus datos y confirma el guardado. | Pulsa **Editar pedido** y después **Guardar pedido**. |
+| Eliminar | Pulsa **Eliminar** y comprueba el nombre en el diálogo antes de confirmar. | Pulsa **Eliminar pedido** y confirma en el diálogo. |
+
+![Mis pedidos en la web, filtrado por nombre, con un resultado y sus acciones de edición y borrado](docs/capturas/web-buscar-pedido.png)
+
+### 4. Cerrar sesión y consultar la ayuda
+
+Pulsa **Cerrar sesión** en el aviso de la web o en **Mis pedidos** de Android. En la web, **Ayuda** explica cómo usar los pedidos y qué hacer si se pierde la conexión. Para cambiar el tema, abre **Configuración** y marca o desmarca **Modo oscuro**.
