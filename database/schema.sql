@@ -1,6 +1,5 @@
--- LocalPixel: esquema inicial propuesto para MySQL/MariaDB (InnoDB).
+-- LocalPixel: esquema inicial para MySQL (InnoDB).
 -- Ejecutar en una base nueva y vacía. No es una migración.
--- Ejecutado y verificado en MySQL 8.4.3 de Laragon el 2026-11-03.
 
 CREATE DATABASE IF NOT EXISTS localpixel
     CHARACTER SET utf8mb4

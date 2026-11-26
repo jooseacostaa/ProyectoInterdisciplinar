@@ -1,10 +1,21 @@
 # La web tiene su propio repositorio Git.
 /localpixel/
 
-# Material de clase y archivos generados.
+# Material de clase y documentación de trabajo local.
 /Requisitos-Proyecto-JoseAcosta.pdf
+/docs/IPW-memoria-para-google-docs.html
+
+# Temporales y copias de seguridad.
 /tmp/
 *.drawio.bkp
+*.tmp
+*.bak
+*.orig
+*.rej
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
 
 # Configuración local y claves.
 /.idea/
@@ -17,3 +28,4 @@
 *.pem
 *.key
 *.p12
+*.pfx
