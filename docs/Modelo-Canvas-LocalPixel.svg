@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Modelo Canvas de LocalPixel</title>
+  <desc id="desc">Lienzo convencional de nueve bloques para el modelo de negocio LocalPixel.</desc>
+  <style>
+    .bg { fill: #f8fafc; }
+    .box { fill: #ffffff; stroke: #94a3b8; stroke-width: 2; }
+    .head { fill: #12355b; }
+    .title { font-family: Arial, sans-serif; font-size: 38px; font-weight: 700; fill: #12355b; }
+    .subtitle { font-family: Arial, sans-serif; font-size: 18px; fill: #475569; }
+    .headtext { font-family: Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #ffffff; }
+    .body { font-family: Arial, sans-serif; font-size: 15px; fill: #1e293b; }
+    .foot { font-family: Arial, sans-serif; font-size: 14px; fill: #475569; }
+  </style>
+  <rect class="bg" width="1920" height="1080"/>
+
+  <text class="title" x="80" y="58">MODELO CANVAS - LOCALPIXEL</text>
+  <text class="subtitle" x="80" y="86">Hipótesis iniciales para validar con potenciales clientes</text>
+  <line x1="80" y1="105" x2="1840" y2="105" stroke="#f2b134" stroke-width="4"/>
+
+  <!-- Socios clave -->
+  <rect class="box" x="80" y="130" width="260" height="690" rx="3"/>
+  <rect class="head" x="80" y="130" width="260" height="48" rx="3"/>
+  <text class="headtext" x="100" y="161">SOCIOS CLAVE</text>
+  <text class="body" x="100" y="208">
+    <tspan x="100" dy="0">• Proveedores de dominio</tspan><tspan x="100" dy="22">  y alojamiento web.</tspan>
+    <tspan x="100" dy="34">• Pasarelas de pago y</tspan><tspan x="100" dy="22">  facturación, cuando haya</tspan><tspan x="100" dy="22">  tienda online.</tspan>
+    <tspan x="100" dy="34">• Profesionales externos:</tspan><tspan x="100" dy="22">  fotografía, diseño, textos,</tspan><tspan x="100" dy="22">  SEO o traducción.</tspan>
+    <tspan x="100" dy="34">• Cámara de Comercio,</tspan><tspan x="100" dy="22">  asociaciones y redes locales</tspan><tspan x="100" dy="22">  para llegar a pymes.</tspan>
+    <tspan x="100" dy="34">• Colaboradores freelance si</tspan><tspan x="100" dy="22">  aumenta el volumen de</tspan><tspan x="100" dy="22">  proyectos.</tspan>
+  </text>
+
+  <!-- Actividades clave -->
+  <rect class="box" x="350" y="130" width="300" height="335" rx="3"/>
+  <rect class="head" x="350" y="130" width="300" height="48" rx="3"/>
+  <text class="headtext" x="370" y="161">ACTIVIDADES CLAVE</text>
+  <text class="body" x="370" y="208">
+    <tspan x="370" dy="0">• Captación y análisis de</tspan><tspan x="370" dy="22">  necesidades del negocio.</tspan>
+    <tspan x="370" dy="30">• Diseño, desarrollo y pruebas</tspan><tspan x="370" dy="22">  de sitios web.</tspan>
+    <tspan x="370" dy="30">• Configuración del dominio,</tspan><tspan x="370" dy="22">  publicación y revisión final.</tspan>
+    <tspan x="370" dy="30">• Soporte, mantenimiento y</tspan><tspan x="370" dy="22">  mejora a partir del feedback.</tspan>
+  </text>
+
+  <!-- Recursos clave -->
+  <rect class="box" x="350" y="475" width="300" height="345" rx="3"/>
+  <rect class="head" x="350" y="475" width="300" height="48" rx="3"/>
+  <text class="headtext" x="370" y="506">RECURSOS CLAVE</text>
+  <text class="body" x="370" y="553">
+    <tspan x="370" dy="0">• Conocimientos de desarrollo</tspan><tspan x="370" dy="22">  web, API y bases de datos.</tspan>
+    <tspan x="370" dy="30">• Prototipo LocalPixel: web,</tspan><tspan x="370" dy="22">  app Android y flujo de</tspan><tspan x="370" dy="22">  solicitud de pedidos.</tspan>
+    <tspan x="370" dy="30">• Equipo, herramientas de</tspan><tspan x="370" dy="22">  desarrollo y repositorio.</tspan>
+    <tspan x="370" dy="30">• Marca, portfolio, dominio y</tspan><tspan x="370" dy="22">  tiempo de trabajo.</tspan>
+  </text>
+
+  <!-- Propuesta de valor -->
+  <rect class="box" x="660" y="130" width="360" height="690" rx="3"/>
+  <rect class="head" x="660" y="130" width="360" height="48" rx="3"/>
+  <text class="headtext" x="680" y="161">PROPUESTA DE VALOR</text>
+  <text class="body" x="680" y="208">
+    <tspan x="680" dy="0">• Sitios corporativos, portfolios</tspan><tspan x="680" dy="22">  y tiendas online ajustados</tspan><tspan x="680" dy="22">  a la necesidad del negocio.</tspan>
+    <tspan x="680" dy="34">• Un inicio de pedido guiado:</tspan><tspan x="680" dy="22">  el cliente explica su idea y</tspan><tspan x="680" dy="22">  selecciona los servicios.</tspan>
+    <tspan x="680" dy="34">• Explicaciones sencillas,</tspan><tspan x="680" dy="22">  alcance por escrito y contacto</tspan><tspan x="680" dy="22">  cercano durante el proyecto.</tspan>
+    <tspan x="680" dy="34">• Diseño pensado para móvil,</tspan><tspan x="680" dy="22">  accesibilidad y carga ligera.</tspan>
+    <tspan x="680" dy="34">• Solución proporcional: no se</tspan><tspan x="680" dy="22">  recomienda una tienda online</tspan><tspan x="680" dy="22">  si basta una web corporativa.</tspan>
+  </text>
+
+  <!-- Relación -->
+  <rect class="box" x="1030" y="130" width="300" height="335" rx="3"/>
+  <rect class="head" x="1030" y="130" width="300" height="48" rx="3"/>
+  <text class="headtext" x="1050" y="161">RELACIÓN CON CLIENTES</text>
+  <text class="body" x="1050" y="208">
+    <tspan x="1050" dy="0">• Primer contacto y recogida</tspan><tspan x="1050" dy="22">  de necesidades.</tspan>
+    <tspan x="1050" dy="30">• Propuesta y alcance por</tspan><tspan x="1050" dy="22">  escrito antes de desarrollar.</tspan>
+    <tspan x="1050" dy="30">• Actualizaciones directas</tspan><tspan x="1050" dy="22">  durante el proyecto.</tspan>
+    <tspan x="1050" dy="30">• Entrega, guía básica y opción</tspan><tspan x="1050" dy="22">  de soporte posterior.</tspan>
+  </text>
+
+  <!-- Canales -->
+  <rect class="box" x="1030" y="475" width="300" height="345" rx="3"/>
+  <rect class="head" x="1030" y="475" width="300" height="48" rx="3"/>
+  <text class="headtext" x="1050" y="506">CANALES</text>
+  <text class="body" x="1050" y="553">
+    <tspan x="1050" dy="0">• Web de LocalPixel y flujo</tspan><tspan x="1050" dy="22">  de solicitud online.</tspan>
+    <tspan x="1050" dy="30">• Contacto directo: correo,</tspan><tspan x="1050" dy="22">  teléfono y reuniones.</tspan>
+    <tspan x="1050" dy="30">• Portfolio, redes sociales y</tspan><tspan x="1050" dy="22">  contenidos de proyectos.</tspan>
+    <tspan x="1050" dy="30">• Recomendaciones de clientes</tspan><tspan x="1050" dy="22">  y colaboradores.</tspan>
+    <tspan x="1050" dy="30">• Asociaciones y redes locales.</tspan>
+  </text>
+
+  <!-- Segmentos -->
+  <rect class="box" x="1340" y="130" width="500" height="690" rx="3"/>
+  <rect class="head" x="1340" y="130" width="500" height="48" rx="3"/>
+  <text class="headtext" x="1360" y="161">SEGMENTOS DE CLIENTES</text>
+  <text class="body" x="1360" y="208">
+    <tspan x="1360" dy="0">• Cliente principal: microempresas y autónomos de Canarias</tspan>
+    <tspan x="1360" dy="22">  que necesitan crear o mejorar su presencia web.</tspan>
+    <tspan x="1360" dy="34">• Prioridad inicial: negocios de servicios y comercio local</tspan>
+    <tspan x="1360" dy="22">  que dependen de redes sociales o no tienen una web útil.</tspan>
+    <tspan x="1360" dy="34">• Persona que decide: propietario/a o profesional autónomo/a.</tspan>
+    <tspan x="1360" dy="34">• Personas usuarias finales: clientes del negocio que buscan</tspan>
+    <tspan x="1360" dy="22">  información, contacto, servicios o productos.</tspan>
+    <tspan x="1360" dy="34">• Necesidad principal: explicar mejor lo que ofrecen y tener</tspan>
+    <tspan x="1360" dy="22">  un canal digital propio para recibir contactos o ventas.</tspan>
+    <tspan x="1360" dy="34">• Segmento pendiente de afinar mediante entrevistas por isla,</tspan>
+    <tspan x="1360" dy="22">  municipio y tipo de actividad.</tspan>
+  </text>
+
+  <!-- Costes -->
+  <rect class="box" x="80" y="840" width="940" height="170" rx="3"/>
+  <rect class="head" x="80" y="840" width="940" height="48" rx="3"/>
+  <text class="headtext" x="100" y="871">ESTRUCTURA DE COSTES</text>
+  <text class="body" x="100" y="918">
+    <tspan x="100" dy="0">• Fijos: dominio, alojamiento, herramientas de desarrollo, conexión, marca y promoción.</tspan>
+    <tspan x="100" dy="30">• Variables: horas de desarrollo, recursos o licencias específicas, colaboradores externos,</tspan>
+    <tspan x="100" dy="22">  contenido visual, captación, soporte y mantenimiento de cada proyecto.</tspan>
+  </text>
+
+  <!-- Ingresos -->
+  <rect class="box" x="1030" y="840" width="810" height="170" rx="3"/>
+  <rect class="head" x="1030" y="840" width="810" height="48" rx="3"/>
+  <text class="headtext" x="1050" y="871">FUENTES DE INGRESOS</text>
+  <text class="body" x="1050" y="918">
+    <tspan x="1050" dy="0">• Pago por proyecto: sitio corporativo, portfolio o tienda online.</tspan>
+    <tspan x="1050" dy="30">• Servicios adicionales: mantenimiento, actualizaciones, alojamiento, dominio o mejoras.</tspan>
+    <tspan x="1050" dy="30">• Los precios, condiciones de pago y demanda se validarán con potenciales clientes.</tspan>
+  </text>
+
+  <text class="foot" x="80" y="1047">Canvas basado en el modelo convencional de nueve bloques. Las afirmaciones de mercado, precio y demanda son hipótesis hasta validarlas.</text>
+</svg>

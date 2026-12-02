@@ -210,9 +210,9 @@ Los errores de validación devuelven `400`, la falta de sesión o las credencial
 
 Los manuales incluyen las instrucciones completas y las capturas de funcionamiento.
 
-| Manual | PDF | Versión editable |
-|---|---|---|
-| Instalación | [Ver PDF](docs/ManualdeInstalacion.pdf) | [HTML](docs/Manual-de-instalacion.html) |
-| Usuario | [Ver PDF](docs/ManualdeUsuario.pdf) | [HTML](docs/Manual-de-usuario.html) |
+| Manual | PDF |
+|---|---|
+| Instalación | [Ver PDF](docs/ManualdeInstalacion.pdf) |
+| Usuario | [Ver PDF](docs/ManualdeUsuario.pdf) |
 
-Los PDF se pueden consultar desde GitHub. Para abrir las versiones HTML, descarga el archivo y ábrelo en el navegador.
+Los PDF se pueden consultar desde GitHub.
